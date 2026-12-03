@@ -1,0 +1,34 @@
+:root { --bg: #0e1117; --panel: #161b26; --text: #e6e9ef; --muted: #9aa3b2; --accent: #ff4b4b; --line: #262c3a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: #8ab4ff; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+header { border-bottom: 1px solid var(--line); background: var(--panel); }
+header .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; flex-wrap: wrap; }
+.logo { font-weight: 700; color: var(--text); text-decoration: none; }
+nav a { margin-left: 18px; color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--text); }
+section { padding: 32px 0; border-bottom: 1px solid var(--line); }
+.hero h1 { font-size: 2.1rem; line-height: 1.25; margin: 0 0 12px; }
+.btn { display: inline-block; background: var(--accent); color: #fff; padding: 10px 18px; border-radius: 8px; text-decoration: none; margin: 6px 8px 0 0; }
+.btn.ghost { background: transparent; border: 1px solid var(--line); color: var(--text); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.card h3 { margin: 0 0 6px; font-size: 1rem; }
+.card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.muted { color: var(--muted); }
+code { background: var(--panel); padding: 1px 5px; border-radius: 4px; }
+.doc h2 { font-size: 1.15rem; margin-top: 26px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 30px 0; }
+footer { color: var(--muted); font-size: 0.85rem; padding: 24px 0 40px; }
+
+@media print {
+  body { background: #fff; color: #111; font-size: 11pt; }
+  header nav, .btn { display: none; }
+  header { background: #fff; border-bottom: 1px solid #ccc; }
+  .logo { color: #111; }
+  a { color: #0b57d0; }
+  code { background: #f1f3f4; }
+  .muted, footer { color: #555; }
+  section, .doc h2 { break-inside: avoid; }
+}
